@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+.input_box {
+    @apply border border-gray-300 rounded-md p-2 w-full mb-6; /*fix mb-6*/
+}
+
+.btn {
+    @apply bg-blue-500 text-white py-2 px-4 rounded-md hover:bg-blue-600;
+}
+.profile {
+    @apply max-w-md mx-auto bg-white p-6 rounded-lg shadow-md;
+}
+
+.profile-photo {
+    @apply w-32 h-32 rounded-full bg-amber-800 mx-auto;
+}
+
+.follow {
+    @apply flex items-center justify-center gap-x-4 rounded-md text-white;
+}
+
+.follow-link {
+    @apply hover:underline text-black;
+}
+
+.profile-details {
+    @apply  mt-4 p-4
+}
+
+.profile-btns {
+    @apply flex justify-between mt-4;
+}
+
+.profile-edit-btn {
+    @apply bg-yellow-500 hover:bg-yellow-600;
+}
+
+.profile-save-btn {
+    @apply bg-green-500 hover:bg-green-600;
+}
+
+.pledged-posts {
+    @apply mt-6 p-6 flex flex-wrap gap-6 rounded-md mx-auto max-w-6xl;
+}
+
+.posts {
+    @apply border border-black p-2 rounded-md w-fit h-full;
+}
+
+.follow-box {
+    @apply flex flex-col mx-auto py-4 rounded-xl w-[30%] h-[70vh] shadow-md;
+}
+
+.follow-owner {
+    @apply text-blue-500 font-bold border-b border-gray-300 pb-2 w-full text-center;
+}
+
+.follow-rest {
+    @apply flex-1 overflow-hidden flex flex-col;
+}
+
+.follow-list-container {
+    @apply mt-4 overflow-y-auto flex-1;
+}
